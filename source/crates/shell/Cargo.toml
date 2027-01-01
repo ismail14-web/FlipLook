@@ -1,0 +1,25 @@
+[package]
+name = "flip-shell"
+description = "FlipLook: a bar of flip tiles for Windows 11, with a board behind the clock"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "fliplook"
+path = "src/main.rs"
+
+[dependencies]
+flip-core.workspace = true
+flip-motion.workspace = true
+flip-compose.workspace = true
+flip-platform.workspace = true
+serde_json.workspace = true
+windows.workspace = true
+windows-core.workspace = true
+windows-numerics.workspace = true
+
+[build-dependencies]
+winresource = "0.1"

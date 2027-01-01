@@ -1,0 +1,14 @@
+[package]
+name = "flip-core"
+description = "Configuration, layout and logic of the FlipLook shell, free of OS code"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+flip-shapes.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true
